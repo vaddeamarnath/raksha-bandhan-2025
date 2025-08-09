@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Raksha Bandhan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="mouseTrackCanvas"></canvas>
+
+    <div class="main-message">Happy Raksha Bandhan!</div>
+    <div style="margin-top: 20px; text-align: center;">
+    <label for="toInput">To Name:</label>
+    <input type="text" id="toInput" placeholder="Recipient Name" style="margin-right:10px;" value="AMARNATH">
+    <label for="fromInput">From Name:</label>
+    <input type="text" id="fromInput" placeholder="Your Name" value="PRASHANTHI">
+    <button onclick="showNames()">Show Names</button>
+    <h2 id="displayName" style="color: #d2691e; margin-top: 20px;">From: PRASHANTHI</h2>
+    </div>
+
+    <div class="letter-image">
+        <div class="animated-mail">
+            <div class="back-fold"></div>
+            <div class="letter">
+                <div id="letterTo" style="text-align:center; color:#1976d2; font-weight:bold; margin-top:10px;">To: AMARNATH</div>
+                <img src="img1.png" alt="Rakhi" class="rakhi-img">
+                <div id="letterName" style="text-align:center; color:#d2691e; font-weight:bold; margin-top:10px;">From: PRASHANTHI</div>
+            </div>
+            <div class="top-fold"></div>
+            <div class="body"></div>
+            <div class="left-fold"></div>
+        </div>
+        <div class="shadow"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+                        
